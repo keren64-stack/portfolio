@@ -1,0 +1,1286 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio | Keren KABONGO |Étudiante BTS SIO SISR</title>
+<meta name="description" content="Portfolio professionnel d'une étudiante en BTS SIO option SISR, technicienne de proximité chez Econocom : systèmes, réseaux et cybersécurité.">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+/* ===== VARIABLES ===== */
+:root{
+  --bg:#08050d;
+  --bg-secondary:#10091a;
+  --card:rgba(25,14,40,.82);
+  --purple:#a855f7;
+  --purple-light:#c084fc;
+  --purple-dark:#7e22ce;
+  --text:#faf7ff;
+  --text-muted:#b8a9c9;
+  --border:rgba(168,85,247,.22);
+  --success:#4ade80;
+  --radius:16px;
+  --transition:.3s ease;
+}
+.logo {
+  font-weight: 700;
+  text-decoration: none;
+  color: inherit;
+}
+
+.logo span {
+  color: #00d4ff; /* à adapter à ta couleur d'accent */
+}
+
+/* ===== RESET ===== */
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-padding-top:80px;scroll-behavior:smooth;}
+body{
+  min-height:100vh;
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--text);
+  background:
+    radial-gradient(circle at 10% 10%,rgba(168,85,247,.22),transparent 30%),
+    radial-gradient(circle at 90% 30%,rgba(192,132,252,.12),transparent 30%),
+    radial-gradient(circle at 50% 100%,rgba(126,34,206,.18),transparent 35%),
+    var(--bg);
+  line-height:1.6;
+  overflow-x:hidden;
+}
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  background-image:
+    linear-gradient(rgba(168,85,247,.025) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(168,85,247,.025) 1px,transparent 1px);
+  background-size:50px 50px;
+  -webkit-mask-image:linear-gradient(to bottom,black,transparent 85%);
+  mask-image:linear-gradient(to bottom,black,transparent 85%);
+  z-index:-1;
+}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;}
+img{max-width:100%;display:block;}
+button{font:inherit;}
+.container{width:min(1100px,90%);margin:auto;}
+
+:focus-visible{outline:2px solid var(--purple-light);outline-offset:3px;}
+
+/* ===== HEADER ===== */
+header{
+  position:fixed;top:0;left:0;width:100%;
+  z-index:1000;
+  background:rgba(8,5,13,.78);
+  -webkit-backdrop-filter:blur(18px);
+  backdrop-filter:blur(18px);
+  border-bottom:1px solid var(--border);
+}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;}
+.logo{font-family:monospace;font-size:1.35rem;font-weight:bold;color:var(--purple-light);}
+.logo span{color:var(--text);}
+.nav-links{display:flex;align-items:center;gap:28px;}
+.nav-links a{color:var(--text-muted);font-size:.95rem;transition:var(--transition);}
+.nav-links a:hover{color:var(--purple-light);}
+.menu-btn{
+  display:none;
+  background:none;
+  border:none;
+  font-size:1.7rem;
+  line-height:1;
+  color:var(--text);
+  cursor:pointer;
+  padding:4px 8px;
+}
+
+/* ===== HERO ===== */
+.hero{min-height:100vh;display:flex;align-items:center;padding-top:72px;}
+.hero-content{max-width:800px;}
+.terminal-status{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:8px 15px;
+  border:1px solid var(--border);
+  border-radius:50px;
+  background:rgba(20,10,32,.75);
+  color:var(--success);
+  font-family:monospace;
+  margin-bottom:25px;
+}
+.status-dot{width:8px;height:8px;border-radius:50%;background:var(--success);box-shadow:0 0 12px var(--success);}
+.hero h1{font-size:clamp(3rem,7vw,5.8rem);line-height:1;margin-bottom:25px;}
+.hero h1 span{color:var(--purple-light);text-shadow:0 0 35px rgba(168,85,247,.25);}
+.hero h2{color:var(--text-muted);font-size:1.4rem;font-weight:normal;margin-bottom:22px;}
+.hero-description{max-width:680px;color:var(--text-muted);font-size:1.08rem;margin-bottom:35px;}
+.buttons{display:flex;flex-wrap:wrap;gap:14px;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:13px 22px;
+  border:none;
+  border-radius:9px;
+  font-weight:bold;
+  font-size:1rem;
+  cursor:pointer;
+  transition:var(--transition);
+}
+.btn-primary{
+  color:#fff;
+  background:linear-gradient(135deg,var(--purple),var(--purple-dark));
+  box-shadow:0 8px 25px rgba(168,85,247,.25);
+}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 14px 35px rgba(168,85,247,.4);}
+.btn-outline{
+  color:var(--text);
+  border:1px solid var(--border);
+  background:rgba(25,14,40,.6);
+}
+.btn-outline:hover{color:var(--purple-light);border-color:var(--purple);}
+
+/* ===== SECTIONS ===== */
+section{padding:100px 0;}
+.section-title{margin-bottom:50px;}
+.section-number{color:var(--purple-light);font-family:monospace;font-size:.95rem;}
+.section-title h2{font-size:2.6rem;margin-top:8px;}
+.section-title p{color:var(--text-muted);margin-top:10px;}
+
+/* ===== ABOUT ===== */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;}
+.about-text p{color:var(--text-muted);margin-bottom:20px;}
+.about-text strong{color:var(--purple-light);}
+.terminal{
+  overflow:hidden;
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  background:#050308;
+  box-shadow:0 20px 60px rgba(0,0,0,.35);
+}
+.terminal-header{
+  display:flex;align-items:center;gap:7px;
+  padding:13px 16px;
+  border-bottom:1px solid var(--border);
+  color:var(--text-muted);
+  font-family:monospace;
+}
+.terminal-header::before{content:"● ● ●";color:var(--purple-light);letter-spacing:4px;margin-right:8px;}
+.terminal-body{min-height:280px;padding:25px;color:#d8b4fe;font-family:monospace;font-size:.92rem;}
+.terminal-command{color:var(--purple-light);}
+.terminal-success{color:var(--success);}
+
+/* ===== BULLES VEILLE ===== */
+.bubbles{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:20px;
+  margin-top:30px;
+}
+.bubble{
+  display:flex;
+  align-items:flex-start;
+  gap:14px;
+  padding:22px 24px;
+  border:1px solid var(--border);
+  border-radius:28px;
+  background:linear-gradient(145deg,rgba(168,85,247,.28),rgba(17,10,28,.85));
+  -webkit-backdrop-filter:blur(15px);
+  backdrop-filter:blur(15px);
+  box-shadow:0 10px 30px rgba(126,34,206,.18);
+  transition:var(--transition);
+}
+.bubble:hover{
+  transform:translateY(-6px);
+  border-color:rgba(192,132,252,.6);
+  box-shadow:0 18px 45px rgba(168,85,247,.35);
+}
+.bubble-icon{
+  flex-shrink:0;
+  width:46px;height:46px;
+  display:flex;align-items:center;justify-content:center;
+  border-radius:50%;
+  background:linear-gradient(135deg,var(--purple),var(--purple-dark));
+  font-size:1.3rem;
+  box-shadow:0 0 18px rgba(168,85,247,.5);
+}
+.bubble p{
+  color:var(--text);
+  font-size:.98rem;
+  margin:0;
+}
+
+.news-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:25px;}
+.news-card{
+  display:flex;flex-direction:column;
+  padding:28px;
+  border:1px solid var(--border);
+  border-radius:24px;
+  background:linear-gradient(145deg,rgba(38,20,58,.85),rgba(17,10,28,.9));
+  box-shadow:0 15px 40px rgba(0,0,0,.3);
+  transition:var(--transition);
+}
+.news-card:hover{
+  transform:translateY(-6px);
+  border-color:rgba(192,132,252,.6);
+  box-shadow:0 20px 50px rgba(126,34,206,.3);
+}
+.news-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px;}
+.news-tag{
+  padding:5px 10px;
+  border-radius:6px;
+  background:rgba(168,85,247,.18);
+  color:var(--purple-light);
+  font-family:monospace;
+  font-weight:bold;
+  font-size:.8rem;
+}
+.news-card h4{font-size:1.3rem;line-height:1.35;margin-bottom:12px;}
+.news-card p{color:var(--text-muted);margin-bottom:20px;}
+.news-link{
+  margin-top:auto;
+  display:inline-flex;align-items:center;gap:8px;
+  color:var(--purple-light);
+  font-weight:bold;
+  transition:var(--transition);
+}
+.news-link:hover{color:#fff;gap:12px;
+}
+
+.period-panel{display:none;}
+.period-panel.active{display:block;}
+.period-head{display:flex;align-items:center;gap:12px;margin-bottom:25px;}
+.period-num{
+  width:44px;height:44px;
+  display:flex;align-items:center;justify-content:center;
+  border-radius:50%;
+  background:linear-gradient(135deg,var(--purple),var(--purple-dark));
+  font-weight:bold;
+  box-shadow:0 0 18px rgba(168,85,247,.5);
+}
+.period-label{
+  padding:10px 22px;
+  border:1px solid var(--border);
+  border-radius:50px;
+  background:rgba(25,14,40,.7);
+  font-weight:bold;
+  font-size:1.15rem;
+}
+
+.news-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:25px;}
+.news-card{
+  display:flex;flex-direction:column;
+  padding:28px;
+  border:1px solid var(--border);
+  border-radius:24px;
+  background:linear-gradient(145deg,rgba(38,20,58,.85),rgba(17,10,28,.9));
+  box-shadow:0 15px 40px rgba(0,0,0,.3);
+  transition:var(--transition);
+}
+.news-card:hover{
+  transform:translateY(-6px);
+  border-color:rgba(192,132,252,.6);
+  box-shadow:0 20px 50px rgba(126,34,206,.3);
+}
+.news-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px;}
+.news-tag{
+  padding:5px 10px;
+  border-radius:6px;
+  background:rgba(168,85,247,.18);
+  color:var(--purple-light);
+  font-family:monospace;
+  font-weight:bold;
+  font-size:.8rem;
+}
+.news-date{color:var(--text-muted);font-family:monospace;font-size:.85rem;}
+.news-card h4{font-size:1.3rem;line-height:1.35;margin-bottom:12px;}
+.news-card p{color:var(--text-muted);margin-bottom:20px;}
+.news-link{
+  margin-top:auto;
+  display:inline-flex;align-items:center;gap:8px;
+  color:var(--purple-light);
+  font-weight:bold;
+  transition:var(--transition);
+}
+.news-link:hover{color:#fff;gap:12px;}
+
+#parcours { scroll-margin-top: 80px; padding: 80px 0; }
+
+.parcours-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.parcours-title { margin-bottom: 24px; font-size: 1.3rem; }
+
+/* Ligne verticale */
+.parcours-col {
+  position: relative;
+  padding-left: 28px;
+  border-left: 2px solid rgba(79, 140, 255, 0.35);
+}
+
+/* Bulle */
+.bubble {
+  position: relative;
+  margin-bottom: 24px;
+  padding: 20px 22px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  transition: transform .25s, border-color .25s;
+}
+.bubble:hover { transform: translateX(6px); border-color: #4f8cff; }
+
+/* Point sur la ligne */
+.bubble::before {
+  content: "";
+  position: absolute;
+  left: -37px;
+  top: 26px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #4f8cff;
+  box-shadow: 0 0 0 4px rgba(79, 140, 255, 0.25);
+}
+
+/* Petite pointe de la bulle */
+.bubble::after {
+  content: "";
+  position: absolute;
+  left: -9px;
+  top: 28px;
+  width: 16px;
+  height: 16px;
+  background: inherit;
+  border-left: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  transform: rotate(45deg);
+}
+
+.bubble-date {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 3px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  background: #6d125e;
+  color: #fff;
+}
+.bubble h4 { margin: 0 0 6px; font-size: 1.05rem; }
+.bubble p { margin: 0; line-height: 1.6; opacity: 0.85; }
+
+/* Bulle "réorientation" */
+.bubble-milestone { border-style: dashed; border-color: #b921b7; 
+}
+
+/* ===== SKILLS ===== */
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+.skill-card{
+  padding:27px;
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  background:linear-gradient(145deg,rgba(38,20,58,.85),rgba(17,10,28,.85));
+  -webkit-backdrop-filter:blur(15px);
+  backdrop-filter:blur(15px);
+  transition:var(--transition);
+}
+.skill-card:hover{transform:translateY(-7px);border-color:rgba(192,132,252,.6);box-shadow:0 20px 50px rgba(126,34,206,.2);}
+.skill-icon{font-size:2rem;margin-bottom:15px;}
+.skill-card h3{margin-bottom:10px;}
+.skill-card p{color:var(--text-muted);font-size:.94rem;}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px;}
+.tag{
+  padding:5px 9px;
+  border-radius:5px;
+  background:rgba(168,85,247,.09);
+  color:var(--purple-light);
+  font-family:monospace;
+  font-size:.75rem;
+}
+
+/* ===== PROJETS ===== */
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:25px;}
+.project-card{
+  overflow:hidden;
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  background:var(--card);
+  transition:var(--transition);
+}
+.project-card:hover{transform:translateY(-6px);border-color:rgba(192,132,252,.6);}
+.project-visual{
+  height:190px;
+  display:flex;align-items:center;justify-content:center;
+  background:radial-gradient(circle,rgba(168,85,247,.22),transparent 65%);
+  font-size:4.2rem;
+}
+.project-content{padding:27px;}
+.project-content h3{margin-bottom:10px;}
+.project-content p{color:var(--text-muted);margin-bottom:15px;}
+.project-content .tags{margin-top:0;}
+
+/* ===== EXPÉRIENCE ===== */
+.timeline{position:relative;max-width:850px;}
+.timeline::before{
+  content:"";
+  position:absolute;left:8px;top:0;bottom:0;width:2px;
+  background:linear-gradient(to bottom,var(--purple),rgba(168,85,247,.05));
+}
+.timeline-item{position:relative;padding-left:42px;margin-bottom:50px;}
+.timeline-dot{
+  position:absolute;left:0;top:6px;
+  width:18px;height:18px;
+  border-radius:50%;
+  background:var(--purple);
+  box-shadow:0 0 18px rgba(168,85,247,.6);
+}
+.timeline-date{color:var(--purple-light);font-family:monospace;margin-bottom:6px;}
+.timeline-item h3{margin-bottom:10px;}
+.timeline-item p{color:var(--text-muted);}
+.company-logo{
+  display:inline-flex;align-items:center;
+  margin:12px 0 16px;
+  padding:10px 16px;
+  border-radius:8px;
+  background:#fff;
+  color:#101b24;
+  font-weight:bold;
+}
+.company-logo img{width:170px;height:auto;}
+
+/* ===== ÉPREUVE E5 ===== */
+.accent{font-family:Georgia,serif;font-style:italic;color:var(--purple-light);}
+.e5-heading{text-align:center;font-size:1.3rem;margin:45px 0 20px;}
+.e5-legend{
+  display:flex;flex-wrap:wrap;justify-content:center;gap:14px 24px;
+  padding:24px;
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  background:var(--card);
+  color:var(--text-muted);
+  font-size:.92rem;
+}
+.e5-legend span{display:inline-flex;align-items:center;gap:8px;}
+.e5-legend i{width:14px;height:14px;border-radius:4px;display:inline-block;}
+
+.e5-filters{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:35px 0;}
+.e5-btn,#e5-comp{
+  padding:10px 20px;
+  border:1px solid var(--border);
+  border-radius:50px;
+  background:rgba(25,14,40,.7);
+  color:var(--text-muted);
+  font-weight:bold;
+  cursor:pointer;
+  transition:var(--transition);
+}
+.e5-btn:hover,#e5-comp:hover{color:var(--purple-light);border-color:var(--purple);}
+.e5-btn.active{
+  color:#fff;border-color:transparent;
+  background:linear-gradient(135deg,var(--purple),var(--purple-dark));
+  box-shadow:0 8px 25px rgba(168,85,247,.35);
+}
+#e5-comp{color:var(--purple-light);}
+#e5-comp option{background:#10091a;color:var(--text);}
+
+.e5-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:25px;}
+.e5-card{
+  position:relative;
+  display:flex;flex-direction:column;
+  padding:28px;
+  border:1px solid var(--border);
+  border-radius:24px;
+  background:linear-gradient(145deg,rgba(38,20,58,.85),rgba(17,10,28,.9));
+  box-shadow:0 15px 40px rgba(0,0,0,.3);
+  transition:var(--transition);
+}
+.e5-card:hover{
+  transform:translateY(-6px);
+  border-color:rgba(192,132,252,.6);
+  box-shadow:0 20px 50px rgba(126,34,206,.3);
+}
+.e5-card[hidden]{display:none;}
+.e5-wide{grid-column:1/-1;}
+.e5-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;}
+.e5-dots{display:flex;gap:6px;}
+.e5-dots i{width:12px;height:12px;border-radius:4px;display:inline-block;}
+.e5-card h4{font-size:1.3rem;line-height:1.35;margin-bottom:12px;}
+.e5-card p{color:var(--text-muted);margin-bottom:16px;}
+.e5-card .tags{margin-top:auto;padding-top:6px;}
+.e5-card .news-link{margin-top:18px;}
+.e5-list{margin:0 0 18px 18px;list-style:disc;color:var(--text-muted);}
+.e5-list li{margin-bottom:6px;}
+.e5-list strong{color:var(--purple-light);}
+.e5-shot{
+  width:100%;max-width:420px;
+  margin:6px 0 20px;
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  box-shadow:0 15px 40px rgba(0,0,0,.4);
+}
+
+/* Carte confidentielle */
+.e5-locked{border-style:dashed;}
+.e5-lock{
+  width:54px;height:54px;
+  display:flex;align-items:center;justify-content:center;
+  margin-bottom:14px;
+  border-radius:50%;
+  background:linear-gradient(135deg,var(--purple),var(--purple-dark));
+  font-size:1.5rem;
+  box-shadow:0 0 22px rgba(168,85,247,.5);
+}
+.e5-empty{text-align:center;color:var(--text-muted);margin-top:30px;
+}
+
+/* ===== CONTACT ===== */
+.contact-box{
+  padding:40px;
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  background:var(--card);
+  -webkit-backdrop-filter:blur(15px);
+  backdrop-filter:blur(15px);
+}
+.contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:45px;}
+.contact-info{color:var(--text-muted);}
+.contact-item{margin-bottom:20px;}
+.contact-item strong{color:var(--text);display:block;}
+.contact-item a{color:var(--purple-light);}
+form{display:flex;flex-direction:column;gap:15px;}
+input,textarea{
+  width:100%;
+  padding:14px;
+  border:1px solid var(--border);
+  border-radius:8px;
+  background:rgba(5,3,8,.75);
+  color:#fff;
+  font-family:inherit;
+  font-size:1rem;
+  transition:var(--transition);
+}
+input::placeholder,textarea::placeholder{color:#9a8bb0;}
+input:focus,textarea:focus{outline:none;border-color:var(--purple);box-shadow:0 0 0 3px rgba(168,85,247,.25);}
+textarea{min-height:150px;resize:vertical;}
+.visually-hidden{
+  position:absolute;width:1px;height:1px;overflow:hidden;
+  clip:rect(0 0 0 0);white-space:nowrap;
+}
+
+/* ===== FOOTER ===== */
+footer{padding:30px 0;border-top:1px solid var(--border);text-align:center;color:var(--text-muted);}
+footer span{color:var(--purple-light);}
+
+/* ===== ANIMATIONS ===== */
+.js .reveal{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease;}
+.js .reveal.active{opacity:1;transform:none;}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto;}
+  .js .reveal{opacity:1;transform:none;transition:none;}
+  *{transition:none !important;}
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width:850px){
+  .menu-btn{display:block;}
+  .nav-links{
+    position:absolute;top:72px;left:0;width:100%;
+    display:none;
+    flex-direction:column;
+    align-items:flex-start;
+    padding:25px;
+    background:rgba(8,5,13,.98);
+    border-bottom:1px solid var(--border);
+  }
+  .nav-links.active{display:flex;}
+  .about-grid,.contact-grid,.skills-grid,.projects{grid-template-columns:1fr;}
+  .hero h1{font-size:3.2rem;}
+  section{padding:75px 0;}
+}
+@media (max-width:500px){
+  .hero h1{font-size:2.7rem;}
+  .hero h2{font-size:1.15rem;}
+  .contact-box{padding:25px;}
+  .btn{width:100%;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<header>
+  <nav class="container" aria-label="Navigation principale">
+    <a href="#accueil" class="logo"><span>&lt;</span> Portfolio <span>/&gt;</span></a>
+
+    <button type="button" class="menu-btn" id="menuBtn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#accueil">Accueil</a></li>
+      <li><a href="#apropos">À propos</a></li>
+      <li><a href="#entreprise">Entreprise</a></li>
+      <li><a href="#Mes certifications">Certifications</a></li>
+      <li><a href="#projets">Projets</a></li>
+      <li><a href="#veille">Veille</a></li>
+      <li><a href="#epreuve-e5"> Epreuve E5</a></li>
+      <li><a href="#epreuve-e6"> Epreuve E6</a></li>
+      
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ===== ACCUEIL ===== -->
+  <section class="hero" id="accueil">
+    <div class="container">
+      <div class="hero-content reveal">
+        <div class="terminal-status">
+          <span class="status-dot" aria-hidden="true"></span>
+          Alternante chez Econocom
+        </div>
+
+        <h1><br><span>Keren Kabongo</span></h1>
+        <h2>Bienvenue sur mon portfolio | Étudiante BTS SIO SISR  et Alternante en tant que technicienne de proximité chez Econocom </h2>
+
+        <p class="hero-description">
+          Étudiante en BTS SIO, je me spécialise dans les solutions d'infrastructure, systèmes et réseaux. Curieuse, rigoureuse et motivée, j'aime apprendre continuellement et enrichir mes connaissances, en particulier dans le domaine de l'informatique. 
+        </p>
+
+        <div class="buttons">
+          <a href="#projets" class="btn btn-primary">Découvrir mes projets</a>
+          <a href="https://6617569a-e8a3-41f6-8f78-1fec262fda1a.filesusr.com/ugd/3cff9c_b1417692108f41fcb3757b8de470b740.pdf" class="btn btn-outline" target="_blank" rel="noopener">Télécharger mon CV</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== À PROPOS ===== -->
+  <section id="apropos">
+    <div class="container">
+      <div class="section-title reveal">
+        <div class="section-number">01-À propos
+ </div>
+        <h2> Qui suis-je ?</h2>
+        <p>Découvrez mon parcours et mon profil professionnel.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>Actuellement <strong> étudiante en BTS SIO option SISR</strong> à PST&B, je poursuis mon alternance au sein de l'entreprise Econocom en tant que technicienne de proximité. J'allie formation avancée et expérience terrain pour afin de développer mes compétences en assistance aux utilisateurs, en maintenance informatique et en résolution d'incidents.</p>
+          <p>Mon objectif est de mettre mes compétences au service d'une infrastructure fiable, performante et sécurisée.</p>
+          <a href="#contact" class="btn btn-primary">Me contacter</a>
+
+          <div class="parcours-grid">
+         </div>
+      </div>
+
+
+      <!-- COLONNE PROFESSIONNELLE -->
+      <div class="parcours-col">
+        <h3 class="parcours-title">Parcours professionnel</h3>
+
+          <div class="bubble reveal">
+          <span class="bubble-date">Octobre 2025 – Aujourd'hui</span>
+          <h4>Alternante Technicienne de proximité</h4>
+          <p>Econocom :support utilisateurs, installation et configuration de postes, résolution d'incidents.</p>
+          </div>
+
+          <div class="bubble reveal">
+          <span class="bubble-date">Mars–Juillet 2025</span>
+          <h4>Assistante administrative & sourcing en stage </h4>
+          <p>Formaposte Ile de France : gestion administrative et recherche de candidats.</p>
+          </div>
+          
+
+        <div class="bubble reveal">
+          <span class="bubble-date">Juillet 2023 – 2024</span>
+          <h4>Alternante : Assistante recrutement</h4>
+          <p>Synergie :  publications des offres d’emploi, planification et coordination des sessions de recrutement.</p>
+        </div>
+      </div>
+
+      <!-- COLONNE SCOLAIRE -->
+      <div class="parcours-col">
+        <h3 class="parcours-title">Parcours scolaire</h3>
+
+        <div class="bubble reveal">
+          <span class="bubble-date"> En cours</span>
+          <h4>BTS SIO option SISR</h4>
+          <p>Services informatiques aux organisations : solutions d'infrastructure, systèmes et réseaux.</p>
+        </div>
+
+        <div class="bubble reveal">
+          <span class="bubble-date">2022/2025</span>
+          <h4>BUT GEA GPRH</h4>
+          <p>Gestion des entreprises et des administrations, parcours gestion et pilotage des ressources humaines.</p>
+        </div>
+
+        <div class="bubble reveal">
+          <span class="bubble-date">2019/2022</span>
+          <h4>Bac STMG Mention Bien </h4>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== COMPÉTENCES ===== -->
+  <section id="competences">
+    <div class="container">
+      <div class="section-title reveal">
+        <div class="section-number"> Mes COMPÉTENCES</div>
+        <h2>Mes compétences</h2>
+        <p>Les domaines techniques que je pratique.</p>
+      </div>
+
+      <div class="skills-grid">
+
+        <article class="skill-card reveal">
+          <div class="skill-icon" aria-hidden="true">🖥️</div>
+          <h3>Systèmes</h3>
+          <p>Administration et maintenance des environnements systèmes.</p>
+          <div class="tags">
+            <span class="tag">Windows Server</span><span class="tag">Linux</span><span class="tag">Active Directory</span><span class="tag">PowerShell</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-icon" aria-hidden="true">🌐</div>
+          <h3>Réseaux</h3>
+          <p>Configuration et administration d'infrastructures réseau.</p>
+          <div class="tags">
+            <span class="tag">TCP/IP</span><span class="tag">DNS</span><span class="tag">DHCP</span><span class="tag">VLAN</span><span class="tag">Cisco</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-icon" aria-hidden="true">🔐</div>
+          <h3>Cybersécurité</h3>
+          <p>Sécurisation des infrastructures et application des bonnes pratiques.</p>
+          <div class="tags">
+            <span class="tag">Firewall</span><span class="tag">VPN</span><span class="tag">ACL</span><span class="tag">Hardening</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-icon" aria-hidden="true">☁️</div>
+          <h3>Virtualisation</h3>
+          <p>Création et administration de machines virtuelles.</p>
+          <div class="tags">
+            <span class="tag">VMware</span><span class="tag">VirtualBox</span><span class="tag">Hyper-V</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-icon" aria-hidden="true">⚙️</div>
+          <h3>Administration</h3>
+          <p>Automatisation et supervision des infrastructures.</p>
+          <div class="tags">
+            <span class="tag">PowerShell</span><span class="tag">Bash</span><span class="tag">Monitoring</span>
+          </div>
+        </article>
+
+        <article class="skill-card reveal">
+          <div class="skill-icon" aria-hidden="true">💾</div>
+          <h3>Sauvegarde</h3>
+          <p>Protection et gestion des données informatiques.</p>
+          <div class="tags">
+            <span class="tag">Backup</span><span class="tag">NAS</span><span class="tag">RAID</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===== PROJETS ===== -->
+  <section id="projets">
+    <div class="container">
+      <div class="section-title reveal">
+        <div class="section-number">03/ PROJETS</div>
+        <h2>Mes projets</h2>
+        <p>Quelques projets réalisés durant ma formation et mes expériences.</p>
+      </div>
+
+      <div class="projects">
+
+        <article class="project-card reveal">
+          <div class="project-visual" aria-hidden="true">🏢</div>
+          <div class="project-content">
+            <h3>Infrastructure Active Directory</h3>
+            <p>Mise en place d'un domaine Windows Server avec Active Directory, utilisateurs, groupes et stratégies de sécurité.</p>
+            <div class="tags">
+              <span class="tag">Windows Server</span><span class="tag">AD DS</span><span class="tag">GPO</span><span class="tag">DNS</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual" aria-hidden="true">🌐</div>
+          <div class="project-content">
+            <h3>Infrastructure réseau</h3>
+            <p>Conception d'une infrastructure réseau comprenant plusieurs VLAN, du routage, du DHCP et des règles de filtrage.</p>
+            <div class="tags">
+              <span class="tag">Cisco</span><span class="tag">VLAN</span><span class="tag">Routing</span><span class="tag">DHCP</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual" aria-hidden="true">🐧</div>
+          <div class="project-content">
+            <h3>Serveur Linux</h3>
+            <p>Installation et configuration d'un serveur Linux destiné à héberger différents services réseau.</p>
+            <div class="tags">
+              <span class="tag">Linux</span><span class="tag">SSH</span><span class="tag">Apache</span><span class="tag">Bash</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual" aria-hidden="true">🔒</div>
+          <div class="project-content">
+            <h3>Sécurisation d'un réseau</h3>
+            <p>Mise en œuvre de règles de sécurité afin de contrôler les accès et protéger les services.</p>
+            <div class="tags">
+              <span class="tag">Firewall</span><span class="tag">ACL</span><span class="tag">VPN</span><span class="tag">Security</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+<!-- ===== VEILLE ===== -->
+  <section id="veille">
+    <div class="container">
+      <div class="section-title reveal">
+        <div class="section-number">04/Veille technologique</div>
+        <h2>MFA, passkeys et accès conditionnel</h2>
+<div class="veille-content reveal">
+  </div>
+      <h3>Que mettre en place quand le mot de passe ne suffit plus ? </h3>
+      <p>
+        Une migration d’une infrastructure VMware consiste à déplacer des VM ou des
+        charges de travail d’un environnement à un autre. En exploitant la suite VMware,
+        il est possible de convertir des réseaux physiques en VM pour réduire la
+        dépendance matérielle et de transférer des VM entre différents environnements.
+      </p>
+
+        <p>Le rachat de VMware par Broadcom en 2023 a changé les licences et les prix qui poussent beaucoup d’entreprises et organisations à reconsidérer leurs plateformes, c’est un cas que je peux rencontrer en entreprise.  </p>
+      
+       <p>
+        Depuis le rachat de VMware par Broadcom, le marché de la virtualisation est
+        bouleversé :
+        <div class="bubbles">
+  <div class="bubble reveal">
+    <span class="bubble-icon">🔑</span>
+    <p>Clé FIDO2</p>
+  </div>
+
+  <div class="bubble reveal">
+    <span class="bubble-icon">📦</span>
+    <p>Regroupement des produits en offres telles que VMware Cloud Foundation.</p>
+  </div>
+
+  <div class="bubble reveal">
+    <span class="bubble-icon">📈</span>
+    <p>Hausses tarifaires.</p>
+  </div>
+
+  <div class="bubble reveal">
+    <span class="bubble-icon">⚖️</span>
+    <p>Réclamations et recours de groupes de clients et d’associations de fournisseurs cloud européens.</p>
+  </div>
+ </div>  <!-- fin de .bubbles -->
+
+<!-- ===== SOURCES / ARTICLES : à coller ICI ===== -->
+      <h3 class="veille-subtitle">Sources et articles</h3>
+<div class="news-grid">
+  <article class="news-card">
+    <div class="news-top">
+    </div>
+    <h4>Microsoft va créer puis activer 3 stratégies d’accès conditionnel pour le MFA </h4>
+    <p>Voici ce qu’il faut savoir</p>
+    <a class="news-link" href="https://www.it-connect.fr/microsoft-va-creer-puis-activer-3-strategies-dacces-conditionnel-pour-le-mfa-voici-ce-quil-faut-savoir/" target="_blank" rel="noopener noreferrer">
+      Lire l'article
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+    </a>
+  </article>
+
+<article class="news-card">
+    <div class="news-top"><span class="news-tag">LINUXFR</span></div>
+    <h4>Broadcom rachète VMware</h4>
+    <p>Journal publié sur LinuxFr autour du rachat de VMware par Broadcom.</p>
+    <a class="news-link" href="https://linuxfr.org/users/claudex/journaux/broadcom-rachete-vmware" target="_blank" rel="noopener noreferrer">Lire l'article ↗</a>
+  </article>
+
+<article class="news-card">
+    <div class="news-top"><span class="news-tag">IT-CONNECT</span></div>
+    <h4>Broadcom officialise le rachat de VMware et le réorganise en 4 entités</h4>
+    <p>Annonce officielle du rachat et nouvelle organisation de VMware en quatre entités.</p>
+    <a class="news-link" href="https://www.it-connect.fr/broadcom-officialise-le-rachat-de-vmware-et-le-reorganise-en-4-entites/" target="_blank" rel="noopener noreferrer">Lire l'article ↗</a>
+  </article>
+<article class="news-card">
+    <div class="news-top"><span class="news-tag">IT-CONNECT</span></div>
+    <h4>Comparaison des alternatives à VMware</h4>
+    <p>Comparatif des solutions de virtualisation pouvant remplacer VMware.</p>
+    <a class="news-link" href="https://www.it-connect.fr/broadcom-officialise-le-rachat-de-vmware-et-le-reorganise-en-4-entites/" target="_blank" rel="noopener noreferrer">Lire l'article ↗</a>
+  </article>
+
+</div>
+
+
+<!-- ===== AUTRES ALTERNATIVES À VMWARE ===== -->
+<h3 class="veille-subtitle">Autres alternatives à VMware</h3>
+
+<div class="news-grid">
+
+  <article class="news-card">
+    <div class="news-top"><span class="news-tag">LINKEDIN</span></div>
+    <h4>« En 2023, Broadcom a changé les règles de VMware »</h4>
+    <p>Publication du groupe CyberGroup.</p>
+    <a class="news-link" href="https://www.linkedin.com/feed/update/urn:li:groupPost:12987669-7518185860207525889/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEAUHEIB6spZyrYA9vL4s_AmH4Ixhzyt9xM&highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7518190163966226432&highlightedUpdateType=SOCIAL_SHARE&origin=SOCIAL_SHARE" target="_blank" rel="noopener noreferrer">Lire la publication ↗</a>
+  </article>
+
+  <article class="news-card">
+    <div class="news-top"><span class="news-tag">LINKEDIN</span></div>
+    <h4>« Quitter VMware : 7 points pour réussir votre exit sans recréer un lock-in »</h4>
+    <p>Par Thibault Airoldi.</p>
+    <a class="news-link" href="https://www.linkedin.com/feed/update/urn:li:groupPost:12987669-7518185860207525889/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEAUHEIB6spZyrYA9vL4s_AmH4Ixhzyt9xM&highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7518190163966226432&highlightedUpdateType=SOCIAL_SHARE&origin=SOCIAL_SHARE" target="_blank" rel="noopener noreferrer">Lire la publication ↗</a>
+  </article>
+
+  <article class="news-card">
+    <div class="news-top"><span class="news-tag">LINKEDIN</span></div>
+    <h4>« Sortir de VMware, le plus simple, c'est de choisir le nouvel hyperviseur »</h4>
+    <p>Par Christophe Isard.</p>
+    <!-- Remplace # par le lien de la publication -->
+    <a class="news-link" href="#" target="_blank" rel="noopener noreferrer">Lire la publication ↗</a>
+  </article>
+
+</div>
+</div>
+
+<!-- ===== EPREUVE E5 ===== -->
+  <section id="epreuve-e5">
+    <div class="container">
+      <div class="section-title reveal">
+        <div class="section-number">05/Epreuve E5</div>
+        <h2>EPREUVE E5</h2>
+        <p>L'épreuve E5 m'a permis de voir ma capacité à assurer le maintien en condition opérationnelle des services informatiques, à gérer un parc technologique et à accompagner les utilisateurs dans la résolution.</p>
+         
+ <div class="buttons" style="justify-content:center;margin-top:25px;">
+        <a class="btn btn-primary" href="documents/tableau-e5.pdf" download>Télécharger le tableau E5</a>
+      </div>
+    </div>
+
+    <!-- Légende -->
+    <h3 class="e5-heading reveal">Liste de mes tâches informatiques</h3>
+    <div class="e5-legend reveal">
+      <span><i style="background:#f87171"></i>Répondre aux incidents et aux demandes d'assistance sur le logiciel SIRUS</span>
+      <span><i style="background:#84cc16"></i>Préparation et masterisation de postes sous Windows 11 et Linux</span>
+      <span><i style="background:#fbbf24"></i>Travailler en mode projet</span>
+      <span><i style="background:#818cf8"></i>Mettre à disposition des utilisateurs un service informatique</span>
+      <span><i style="background:#a34576"></i>Organiser son développement professionnel</span>
+    </div>
+
+    <!-- Filtres -->
+    <div class="e5-filters reveal">
+      <button class="e5-btn active" data-type="all">Toutes</button>
+      <button class="e5-btn" data-type="entreprise">En Entreprise</button>
+      <button class="e5-btn" data-type="scolaire">En milieu Scolaire</button>
+      <select id="e5-comp" aria-label="Filtrer par compétence">
+      <option value="all">Filtrer par compétence</option>
+        <option value="patrimoine">Gérer le patrimoine informatique</option>
+        <option value="incidents">Répondre aux incidents</option>
+        <option value="presence">Présence en ligne</option>
+        <option value="projet">Travailler en mode projet</option>
+        <option value="service">Service aux utilisateurs</option>
+        <option value="dev">Développement professionnel</option>
+      </select>
+    </div>
+
+   <!-- Missions -->
+    <div class="e5-grid">
+
+      <!-- Mission 1 -->
+      <article class="e5-card reveal" data-type="entreprise" data-comp="presence patrimoine">
+        <div class="e5-top">
+          <span class="news-tag">ENTREPRISE</span>
+          <span class="e5-dots"><i style="background:#84cc16"></i><i style="background:#3b82f6"></i></span>
+        </div>
+        <h4>Mission 1 : Serveur Web Ubuntu</h4>
+        <p>Mise en place d'un serveur Web sous Ubuntu (Linux) en milieu entreprise : installation, configuration et mise en ligne du service.</p>
+        <div class="tags">
+          <span class="tag">Ubuntu</span><span class="tag">Linux</span><span class="tag">Apache / Nginx</span>
+        </div>
+      </article>
+
+    <!-- Mission 2 -->
+      <article class="e5-card e5-wide reveal" data-type="entreprise" data-comp="patrimoine">
+        <div class="e5-top">
+          <span class="news-tag">ENTREPRISE</span>
+          <span class="e5-dots"><i style="background:#3b82f6"></i></span>
+        </div>
+        <h4>Mission 2 : Création et résolution de tickets SIRIUS </h4>
+        <p>Création et résolution des tickets des utilisateurs</p>
+        <ul class="e5-list">
+          <li><strong>SIRIUS</strong> (outil de l'entreprise) : permet de visualiser les switches et leur état.</li>
+          <li><strong></strong> : connexion à distance au switch en SSH.</li>
+        </ul>
+        </div>
+      </article>
+
+      <!-- Mission 3 -->
+      <article class="e5-card reveal" data-type="entreprise" data-comp="service">
+        <div class="e5-top">
+          <span class="news-tag">ENTREPRISE</span>
+          <span class="e5-dots"><i style="background:#818cf8"></i></span>
+        </div>
+        <h4>Mission 3 : Authentification par clé Token</h4>
+        <p>Mise en place d'une authentification sécurisée par clé Token pour l'espace Microsoft 365 professionnel (employés et prestataires Econocom uniquement). Une procédure permet à l'utilisateur de définir son mot de passe pour accéder à son dossier.</p>
+        <div class="tags">
+          <span class="tag">Microsoft 365</span><span class="tag">MFA</span><span class="tag">Token</span>
+        </div>
+        <a class="news-link" href="documents/procedure-token.pdf" target="_blank" rel="noopener noreferrer">📄 Voir la procédure (PDF) ↗</a>
+      </article>
+
+       <!-- Mission 4-->
+      <article class="e5-card e5-wide reveal" data-type="entreprise" data-comp="patrimoine">
+        <div class="e5-top">
+          <span class="news-tag">ENTREPRISE</span>
+          <span class="e5-dots"><i style="background:#3b82f6"></i></span>
+        </div>
+        <h4>Mission 4 : Brassage avec un switch HP</h4>
+        <p>Brassage et administration d'un switch HP.</p>
+        <ul class="e5-list">
+          <li><strong>IMC</strong> (outil de l'entreprise) : permet de visualiser les switches et leur état.</li>
+          <li><strong>MobaXterm</strong> : connexion à distance au switch en SSH.</li>
+        </ul>
+        <img class="e5-shot" src="images/mobaxterm.png" alt="Connexion SSH au switch HP avec MobaXterm">
+        <div class="tags">
+          <span class="tag">HP</span><span class="tag">IMC</span><span class="tag">SSH</span><span class="tag">MobaXterm</span>
+        </div>
+      </article>
+
+   
+   <!-- Mission 5 : confidentielle -->
+      <article class="e5-card e5-locked reveal" data-type="entreprise" data-comp="patrimoine service">
+        <div class="e5-top">
+          <span class="news-tag">ENTREPRISE</span>
+          <span class="e5-dots"><i style="background:#760f69"></i><i style="background:#818cf8"></i></span>
+        </div>
+        <div class="e5-lock">🔒</div>
+        <h4>Mission 4 : Configuration d'un poste informatique pour un nouvel utilisateur </h4>
+        <p>Masterisation d'un poste sous Linux et Windows. Les détails de cette mission sont confidentiels et ne peuvent pas être publiés.</p>
+        <div class="tags">
+          <span class="tag">Confidentiel</span><span class="tag">Linux</span><span class="tag">Windows</span>
+        </div>
+      </article>
+
+    </div>
+     <p class="e5-empty" id="e5-empty" hidden>Aucune réalisation pour ce filtre.</p>
+
+  </div>
+</section>
+
+<!-- ===== EPREUVE E6 ===== -->
+<section id="epreuve-e6">
+  <div class="container">
+    <div class="section-title reveal">
+      <div class="section-number">06/Epreuve E6</div>
+      <h2>Deux missions réalisés</h2>
+  
+    </div>
+<div class="e6-missions">
+
+      <!-- MISSION 1 -->
+      <article class="e6-card reveal">
+        <span class="e6-tag">Mission 1</span>
+        <h3>Installation et configuration d'un système Windows 11 sur VM</h3>
+        <ul>
+          <li>Lieu : Econocom (IFPEN), Rueil-Malmaison</li>
+          <li>Période : 2025/2026</li>
+          <li>Outils : VirtualBox / VMware Workstation / Hyper-V, ISO Windows 11, PowerShell</li>
+          <li>Configuration : 4 Go de RAM, 2 processeurs, disque 64 Go, UEFI, Secure Boot, TPM 2.0</li>
+        </ul>
+        <button class="e6-btn" type="button" data-open-modal="modal-e6">
+          Voir le tableau Epreuve E6 
+
+ <button class="e6-btn" type="button" data-open-modal="modal-e6">
+    Voir le tableau Epreuve E6
+  </button>
+
+  <!-- NOUVEAU : lien vers le PDF -->
+  <a class="e6-btn" href="documents/Fiche_situation_epreuve_e6.pdf" target="_blank" rel="noopener">
+    Ouvrir la fiche PDF
+  </a>
+</article>
+
+
+
+
+
+
+
+
+
+
+      </article>
+
+  <!-- ===== EXPÉRIENCE ===== -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-title reveal">
+        <div class="section-number">05/ PARCOURS</div>
+        <h2>Mon expérience</h2>
+        <p>Mon parcours professionnel et ma formation.</p>
+      </div>
+
+      <div class="timeline">
+
+        <article class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2025 — Aujourd'hui</div>
+
+          <a href="https://www.econocom.com/" target="_blank" rel="noopener noreferrer" class="company-logo" aria-label="Site officiel Econocom (nouvel onglet)">
+            <img src="images/econocom-logo.svg" alt="Econocom" width="170" height="40">
+          </a>
+
+          <h3>Technicienne de proximité — Econocom</h3>
+          <p>Participation aux activités de support informatique, maintenance des équipements, assistance aux utilisatrices et utilisateurs et interventions sur les environnements systèmes et réseaux.</p>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2025 — Aujourd'hui</div>
+          <h3>BTS SIO — Option SISR</h3>
+          <p>Formation aux systèmes, réseaux, cybersécurité, administration des serveurs et gestion des infrastructures informatiques.</p>
+        </article>
+
+        <article class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2024 — 2025</div>
+          <h3>Projets personnels</h3>
+          <p>Création de laboratoires virtuels afin de développer mes compétences en administration système, réseau et cybersécurité.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-title reveal">
+        <div class="section-number"></div>
+        <h2>Me contacter</h2>
+        <p>Disponible pour échanger à propos de mes projets, de mon alternance et autres.</p>
+      </div>
+
+      <div class="contact-box reveal">
+        <div class="contact-grid">
+
+          <div class="contact-info">
+            <div class="contact-item">
+              <strong><span aria-hidden="true">📧</span> Email</strong>
+              <a href="mailto:prenom.nom@email.com">kabongokeren64@gmail.com</a>
+            </div>
+
+            <div class="contact-item">
+              <strong><span aria-hidden="true">💼</span> LinkedIn</strong>
+              <!-- À remplacer par l'URL réelle de ton profil -->
+              <a href="https://www.linkedin.com/in/keren-kabongo-informatique/" target="_blank" rel="noopener noreferrer">Mon profil LinkedIn</a>
+            </div>
+
+            <div class="contact-item">
+              <strong><span aria-hidden="true">📍</span> Localisation</strong>
+              Vigneux-sur-Seine,France
+            </div>
+          </div>
+
+          <form id="contactForm">
+            <label class="visually-hidden" for="name">Votre nom</label>
+            <input type="text" id="name" name="name" placeholder="Votre nom" autocomplete="name" required>
+
+            <label class="visually-hidden" for="email">Votre adresse e-mail</label>
+            <input type="email" id="email" name="email" placeholder="Votre adresse e-mail" autocomplete="email" required>
+
+            <label class="visually-hidden" for="message">Votre message</label>
+            <textarea id="message" name="message" placeholder="Votre message" required></textarea>
+
+            <button type="submit" class="btn btn-primary">Envoyer le message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="container">
+    <p>© 2026 <span>Keren Kabongo</span> — Portfolio BTS SIO SISR</p>
+  </div>
+</footer>
+
+<script>
+  /* ----- Menu mobile ----- */
+  const menuBtn = document.getElementById("menuBtn");
+  const navLinks = document.getElementById("navLinks");
+
+  function setMenu(open) {
+    navLinks.classList.toggle("active", open);
+    menuBtn.setAttribute("aria-expanded", String(open));
+    menuBtn.setAttribute("aria-label", open ? "Fermer le menu" : "Ouvrir le menu");
+    menuBtn.textContent = open ? "✕" : "☰";
+  }
+
+  menuBtn.addEventListener("click", () => setMenu(!navLinks.classList.contains("active")));
+  navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", () => setMenu(false)));
+  document.addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
+
+  /* ----- Apparition au défilement ----- */
+  const revealElements = document.querySelectorAll(".reveal");
+
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("active");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealElements.forEach(el => observer.observe(el));
+  } else {
+    revealElements.forEach(el => el.classList.add("active"));
+  }
+
+  /* ----- Formulaire : ouvre le client mail avec le message prérempli ----- */
+  const contactForm = document.getElementById("contactForm");
+  const CONTACT_EMAIL = "prenom.nom@email.com"; // à remplacer par ton adresse réelle
+
+  contactForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const message = document.getElementById("message").value.trim();
+
+    const subject = encodeURIComponent("Message depuis votre portfolio — " + name);
+    const body = encodeURIComponent(message + "\n\n— " + name + " (" + email + ")");
+
+    window.location.href = "mailto:" + CONTACT_EMAIL + "?subject=" + subject + "&body=" + body;
+    contactForm.reset();
+  });
+</script>
+
+</body>
+</html>
